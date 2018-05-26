@@ -9,7 +9,7 @@
 * [Permissions](https://github.com/pixar02/Info-List/wiki/Permissions)
 * [Configurations](https://github.com/pixar02/Info-List/wiki/Configurations)
 * [FAQ](https://github.com/pixar02/Info-List/wiki/FAQ)
-## Other
+### Other
 * [Locale and Translations](https://github.com/pixar02/Info-List/wiki/Locale-and-Translations)
 * [PlaceholderAPI](https://github.com/pixar02/Info-List/wiki/PlaceholderAPI)
 
